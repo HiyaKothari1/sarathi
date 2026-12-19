@@ -9,6 +9,8 @@ import HowItWorks from "./components/HowItWorks";
 import Journey from "./components/Journey";
 import Trust from "./components/Trust";
 import Demo from "./components/Demo";
+import Footer from "./components/Footer";
+
 gsap.registerPlugin(ScrollTrigger);
 
 export default function App() {
@@ -35,6 +37,7 @@ export default function App() {
       <Journey />
       <Trust />
       <Demo />
+      <Footer />
     </main>
   );
 }
