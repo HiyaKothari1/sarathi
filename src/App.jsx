@@ -8,7 +8,7 @@ import Stats from "./components/Stats";
 import HowItWorks from "./components/HowItWorks";
 import Journey from "./components/Journey";
 import Trust from "./components/Trust";
-
+import Demo from "./components/Demo";
 gsap.registerPlugin(ScrollTrigger);
 
 export default function App() {
@@ -34,6 +34,7 @@ export default function App() {
       <HowItWorks />
       <Journey />
       <Trust />
+      <Demo />
     </main>
   );
 }
