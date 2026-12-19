@@ -10,7 +10,7 @@ const TEAM = [
   "Hiya Kothari",
   "Anushka Indoria",
   "Anvesha Saraswat",
-  "Janhavi Shah",
+  "Apurva Dhondage",
 ];
 
 export default function Footer() {
