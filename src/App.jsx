@@ -7,8 +7,8 @@ import Problem from "./components/Problem";
 import Stats from "./components/Stats";
 import HowItWorks from "./components/HowItWorks";
 import Journey from "./components/Journey";
-import Trust from "./components/Trust";
 import Demo from "./components/Demo";
+import Trust from "./components/Trust";
 import Footer from "./components/Footer";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -22,7 +22,12 @@ export default function App() {
     gsap.ticker.add(tick);
     gsap.ticker.lagSmoothing(0);
 
+    const refresh = () => ScrollTrigger.refresh();
+    document.fonts.ready.then(refresh);
+    window.addEventListener("load", refresh);
+
     return () => {
+      window.removeEventListener("load", refresh);
       gsap.ticker.remove(tick);
       lenis.destroy();
     };
@@ -35,8 +40,8 @@ export default function App() {
       <Stats />
       <HowItWorks />
       <Journey />
-      <Trust />
       <Demo />
+      <Trust />
       <Footer />
     </main>
   );
