@@ -3,6 +3,9 @@ import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Hero from "./components/Hero";
+import Problem from "./components/Problem";
+import Stats from "./components/Stats";
+import HowItWorks from "./components/HowItWorks";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -24,7 +27,10 @@ export default function App() {
   return (
     <main>
       <Hero />
-      <div style={{ height: "200vh" }} />
+      <Problem />
+      <Stats />
+      <HowItWorks />
+      <div style={{ height: "100vh" }} />
     </main>
   );
 }

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import "./Hero.css";
+import CursorTrail from "./CursorTrail";
 
 export default function Hero() {
   const root = useRef(null);
