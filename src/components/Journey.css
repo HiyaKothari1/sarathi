@@ -1,0 +1,87 @@
+.journey {
+  padding: 120px 40px;
+}
+
+.journey-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  max-width: 1000px;
+  margin-bottom: 64px;
+}
+
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.tier {
+  border: 1px solid var(--muted);
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.4s ease, background 0.4s ease, color 0.4s ease;
+}
+
+.tier:hover {
+  transform: translateY(-12px);
+  background: var(--cream);
+  color: var(--bg);
+}
+
+.tier-form {
+  align-self: flex-start;
+  background: var(--saffron);
+  color: var(--bg);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.tier h3 {
+  font-family: var(--serif);
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.tier-range {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.tier-fee {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: 1.8rem;
+  color: var(--saffron);
+}
+
+.tier-note {
+  line-height: 1.5;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.journey-callout {
+  margin-top: 64px;
+  padding-left: 24px;
+  border-left: 4px solid var(--saffron);
+  max-width: 800px;
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  line-height: 1.4;
+}
+
+@media (max-width: 800px) {
+  .journey {
+    padding: 80px 20px;
+  }
+  .tiers {
+    grid-template-columns: 1fr;
+  }
+}

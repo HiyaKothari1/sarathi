@@ -6,6 +6,7 @@ import Hero from "./components/Hero";
 import Problem from "./components/Problem";
 import Stats from "./components/Stats";
 import HowItWorks from "./components/HowItWorks";
+import Journey from "./components/Journey";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -30,7 +31,7 @@ export default function App() {
       <Problem />
       <Stats />
       <HowItWorks />
-      <div style={{ height: "100vh" }} />
+      <Journey />
     </main>
   );
 }
